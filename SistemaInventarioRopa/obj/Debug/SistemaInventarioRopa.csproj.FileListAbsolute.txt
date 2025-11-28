@@ -1,0 +1,15 @@
+C:\Users\JOHANNA\Desktop\proyectos C#\SistemaInventarioRopa\SistemaInventarioRopa\bin\Debug\SistemaInventarioRopa.exe.config
+C:\Users\JOHANNA\Desktop\proyectos C#\SistemaInventarioRopa\SistemaInventarioRopa\bin\Debug\SistemaInventarioRopa.exe
+C:\Users\JOHANNA\Desktop\proyectos C#\SistemaInventarioRopa\SistemaInventarioRopa\bin\Debug\SistemaInventarioRopa.pdb
+C:\Users\JOHANNA\Desktop\proyectos C#\SistemaInventarioRopa\SistemaInventarioRopa\obj\Debug\SistemaInventarioRopa.csproj.AssemblyReference.cache
+C:\Users\JOHANNA\Desktop\proyectos C#\SistemaInventarioRopa\SistemaInventarioRopa\obj\Debug\SistemaInventarioRopa.FrmMain.resources
+C:\Users\JOHANNA\Desktop\proyectos C#\SistemaInventarioRopa\SistemaInventarioRopa\obj\Debug\SistemaInventarioRopa.Properties.Resources.resources
+C:\Users\JOHANNA\Desktop\proyectos C#\SistemaInventarioRopa\SistemaInventarioRopa\obj\Debug\SistemaInventarioRopa.csproj.GenerateResource.cache
+C:\Users\JOHANNA\Desktop\proyectos C#\SistemaInventarioRopa\SistemaInventarioRopa\obj\Debug\SistemaInventarioRopa.csproj.CoreCompileInputs.cache
+C:\Users\JOHANNA\Desktop\proyectos C#\SistemaInventarioRopa\SistemaInventarioRopa\obj\Debug\SistemaInventarioRopa.exe
+C:\Users\JOHANNA\Desktop\proyectos C#\SistemaInventarioRopa\SistemaInventarioRopa\obj\Debug\SistemaInventarioRopa.pdb
+C:\Users\JOHANNA\Desktop\proyectos C#\SistemaInventarioRopa\SistemaInventarioRopa\bin\Debug\FontAwesome.Sharp.dll
+C:\Users\JOHANNA\Desktop\proyectos C#\SistemaInventarioRopa\SistemaInventarioRopa\obj\Debug\SistemaI.ACDFB52F.Up2Date
+C:\Users\JOHANNA\Desktop\proyectos C#\SistemaInventarioRopa\SistemaInventarioRopa\obj\Debug\SistemaInventarioRopa.Formularios.AgregarPrenda.resources
+C:\Users\JOHANNA\Desktop\proyectos C#\SistemaInventarioRopa\SistemaInventarioRopa\obj\Debug\SistemaInventarioRopa.Formularios.ConsultarPrendas.resources
+C:\Users\JOHANNA\Desktop\proyectos C#\SistemaInventarioRopa\SistemaInventarioRopa\obj\Debug\SistemaInventarioRopa.Formularios.ConsultarStock.resources
